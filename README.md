@@ -1,6 +1,8 @@
 # Hex Puzzle Solver
 
-A Java backtracking solver for a bead puzzle: seven pieces of five balls each
+A Java backtracking solver for the **kanoodle genius game** bead puzzle: 
+
+seven pieces of five balls each
 must fill a 35-hole hexagonal board. Some pieces start on the board, and the
 program finds where the rest go.
 
